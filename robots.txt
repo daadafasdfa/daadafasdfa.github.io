@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daadafasdfa.github.io/sitemap.xml
